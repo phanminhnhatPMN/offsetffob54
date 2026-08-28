@@ -1,0 +1,7 @@
+# Large binary and dump files exceeding GitHub limits (>50MB / >100MB)
+dec/
+dumper_bin/
+global-metadata.dat
+il2cpp.h
+script.json
+dump.cs
